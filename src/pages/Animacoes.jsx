@@ -13,7 +13,7 @@ function Animacoes() {
         const response = await axios.get('https://ghibliapi.herokuapp.com/films');
         setFilms(response.data);
         } catch (err) {
-        setError('Erro ao buscar os filmes. Tente novamente mais tarde.');
+        setError('Erro ao buscar os filmes');
         }
         setLoading(false);
     };
